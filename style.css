@@ -1,0 +1,482 @@
+/* ================= GENERAL ================= */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI', Arial, sans-serif;
+}
+
+
+body{
+
+    background:#f1f5f9;
+
+}
+
+
+
+/* ================= SIDEBAR ================= */
+
+
+.sidebar{
+
+    width:250px;
+    height:100vh;
+    background:#0f172a;
+    position:fixed;
+    left:0;
+    top:0;
+    padding:25px;
+
+}
+
+
+
+.sidebar h2{
+
+    color:white;
+    text-align:center;
+    font-size:30px;
+    margin-bottom:40px;
+
+}
+
+
+
+.sidebar ul{
+
+    list-style:none;
+
+}
+
+
+
+.sidebar ul li{
+
+    margin:25px 0;
+
+}
+
+
+
+.sidebar ul li a{
+
+    color:white;
+    text-decoration:none;
+    font-size:18px;
+    transition:0.3s;
+
+}
+
+
+
+.sidebar ul li a:hover{
+
+    color:#38bdf8;
+    padding-left:10px;
+
+}
+
+
+
+
+/* ================= MAIN ================= */
+
+
+.main{
+
+    margin-left:250px;
+    padding:35px;
+
+}
+
+
+
+.main h1{
+
+    color:#0f172a;
+    margin-bottom:30px;
+
+}
+
+
+
+
+/* ================= DASHBOARD CARDS ================= */
+
+
+.cards{
+
+    display:flex;
+    gap:25px;
+    flex-wrap:wrap;
+
+}
+
+
+
+.card{
+
+    background:white;
+    width:230px;
+    padding:30px;
+    border-radius:15px;
+    text-align:center;
+    box-shadow:0 8px 20px rgba(0,0,0,0.12);
+    transition:0.3s;
+
+}
+
+
+
+.card:hover{
+
+    transform:translateY(-8px);
+
+}
+
+
+
+.card h2{
+
+    font-size:20px;
+    color:#2563eb;
+    margin-bottom:15px;
+
+}
+
+
+
+.card p{
+
+    font-size:40px;
+    font-weight:bold;
+    color:#0f172a;
+
+}
+
+
+
+
+/* ================= WELCOME TIME ================= */
+
+
+#welcome{
+
+    font-size:25px;
+    color:#2563eb;
+    margin-bottom:10px;
+
+}
+
+
+
+#dateTime{
+
+    background:white;
+    display:inline-block;
+    padding:12px 20px;
+    border-radius:10px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.1);
+    margin-bottom:25px;
+
+}
+
+
+
+
+
+/* ================= INPUT & SELECT ================= */
+
+
+input,
+select{
+
+    width:300px;
+    padding:12px;
+    font-size:16px;
+    border:1px solid #ccc;
+    border-radius:8px;
+    outline:none;
+
+}
+
+
+
+input:focus,
+select:focus{
+
+    border-color:#2563eb;
+
+}
+
+
+
+
+
+/* ================= BUTTON ================= */
+
+
+button{
+
+    padding:12px 22px;
+    background:#2563eb;
+    color:white;
+    border:none;
+    border-radius:8px;
+    cursor:pointer;
+    font-size:15px;
+
+}
+
+
+
+button:hover{
+
+    background:#1d4ed8;
+
+}
+
+
+
+
+
+/* ================= TABLE ================= */
+
+
+table{
+
+    width:100%;
+    margin-top:20px;
+    background:white;
+    border-collapse:collapse;
+    border-radius:10px;
+    overflow:hidden;
+
+}
+
+
+
+table th{
+
+    background:#2563eb;
+    color:white;
+    padding:14px;
+
+}
+
+
+
+table td{
+
+    padding:14px;
+    text-align:center;
+
+}
+
+
+
+table tr{
+
+    border-bottom:1px solid #ddd;
+
+}
+
+
+
+
+/* ================= LOGIN PAGE ================= */
+
+
+.login-body{
+
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:linear-gradient(135deg,#2563eb,#0f172a);
+
+}
+
+
+
+
+.login-box{
+
+    width:380px;
+    padding:40px;
+    background:white;
+    border-radius:20px;
+    text-align:center;
+    box-shadow:0 10px 30px rgba(0,0,0,0.3);
+
+}
+
+
+
+.login-box h1{
+
+    color:#2563eb;
+    font-size:35px;
+    margin-bottom:15px;
+
+}
+
+
+
+.login-box p{
+
+    color:#555;
+    margin-bottom:25px;
+
+}
+
+
+
+.login-box input{
+
+    width:100%;
+    margin:12px 0;
+    padding:14px;
+
+}
+
+
+
+.login-box button{
+
+    width:100%;
+    margin-top:20px;
+    font-size:18px;
+
+}
+
+
+
+
+/* ================= SEARCH BOX ================= */
+
+
+#searchBook{
+
+    width:300px;
+    margin-bottom:15px;
+
+}
+
+
+
+/* ================= DROPDOWN ================= */
+
+
+select{
+
+    background:white;
+
+}
+/* NEW LOGIN DESIGN */
+
+.login-body{
+
+    background-image: url("../image/library.png");
+
+    background-size: cover;
+
+    background-position: center;
+
+    height: 100vh;
+
+}
+
+
+.login-box{
+
+    background:rgba(255,255,255,0.15);
+
+    backdrop-filter:blur(10px);
+
+    border:1px solid rgba(255,255,255,0.3);
+
+    color:white;
+
+}
+
+
+
+.login-box h1{
+
+    color:white;
+
+}
+
+
+.login-box h2{
+
+    color:#38bdf8;
+
+}
+
+
+.login-box p{
+
+    color:white;
+
+}
+.main{
+
+margin-left:250px;
+
+padding:30px;
+
+}
+
+
+.cards{
+
+display:flex;
+
+gap:25px;
+
+margin-top:30px;
+
+flex-wrap:wrap;
+
+}
+
+
+.card{
+
+background:white;
+
+width:220px;
+
+padding:25px;
+
+border-radius:15px;
+
+text-align:center;
+
+box-shadow:0px 5px 15px rgba(0,0,0,0.2);
+
+}
+
+
+.card h2{
+
+font-size:20px;
+
+color:#0f172a;
+
+}
+
+
+.card p{
+
+font-size:35px;
+
+font-weight:bold;
+
+color:#2563eb;
+
+}
